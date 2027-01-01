@@ -5,10 +5,7 @@ name: mac
 on:
   push:
     branches:
-    - main
-  pull_request:
-    branches:
-    - main
+    - test/getdeps-mvfst-pin
 
 permissions:
   contents: read  #  to fetch code (actions/checkout)
